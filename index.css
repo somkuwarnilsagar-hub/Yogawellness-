@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{@apply bg-ivory font-sans text-ink;}
+h1,h2,h3{@apply font-serif;}
+h2{@apply text-3xl md:text-5xl leading-tight;}
+.wrap{@apply mx-auto max-w-6xl px-5;}
+.sec{@apply wrap py-20 md:py-28;}
+@layer components{.btn{@apply inline-block rounded-full bg-forest px-7 py-3 text-sm font-medium tracking-wide text-white transition hover:-translate-y-0.5 hover:shadow-lg;}}
+.field{@apply w-full border-b border-forest/30 bg-transparent py-3 focus:border-forest focus:outline-none;}
+:focus-visible{outline:2px solid #A3AA91;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
